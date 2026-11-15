@@ -5,8 +5,8 @@ Dive #,Date (yyyy-mm-dd),Site,Location,Dive Type,Max depth (m),Average depth (m)
 53,2025-07-05,Deep Reef South,"Závora, Mozambique",Predatory Fish Survey,30.6,18.0,17,30,Air,22,23,18,None,7.5,5,Steel,"8x Jenkins whipray (6F, 1M, 1U), 3x Blotched fantail ray (2M, 1U), 3x Potato grouper, 1x Malabar grouper, 3x african grouper, 2x green turtle (1M, 1F), 1x Loggerhead turtle (F), 4x Couta, school of rainbow runners, 1x Bull shark (U)"
 54,2025-07-05,Sponge City,"Závora, Mozambique",BRUV deployment/Predatory Fish/Practice nudi survey,23.5,17.7,30,39,Air,23,23,3,Light,7.5,5,Steel,1x loggerhead (U)
 55,2025-07-06,Deans,"Závora, Mozambique",Predatory Fish Survey,32.0,20.8,17,30,Air,20,24,20,Light,7.5,5,Steel,"4x Blotched fantail ray (2M, 2F), 3x African grouper, 17x rainbow runners, 1x tiger rockcod, 1x potato bass, 1x spanish dancer"
-56,2025-07-06,Witch's Hat,"Závora, Mozambique",Predatory Fish/Ultrasound/Nudi survey,16.9,13.4,60,67,Air,23,24,4,None,7.5,5,Steel,"1x greyspot guitarfish (U), 1x marbled electric ray (U), 6x pickhandle barracuda, 1x Jenkins whipray (F), 1x peacock grouper, 2x whitetip reef shark, 1x green turtle (U), 4x bluespotted maskray (2F, 2U), 4x blacktip kingfish"
-57,2025-07-10,Great Wall South,"Závora, Mozambique",Predatory Fish/Nudi Survey/Ultrasound,17.5,,40,52,Air,22,23,8,None,7.5,5,Steel,"1x Hawksbill Turtle(F), 1 x Spanish Dancer"
+56,2025-07-06,Witch's Hat,"Závora, Mozambique",Predatory Fish/Ultrasound/Nudi survey,16.9,13.4,60,67,Air,23,24,4,None,7.5,5,Steel,"1x Greyspotted guitarfish (U), 1x marbled electric ray (U), 6x pickhandle barracuda, 1x Jenkins whipray (F), 1x peacock grouper, 2x whitetip reef shark, 1x green turtle (U), 4x bluespotted maskray (2F, 2U), 4x blacktip kingfish"
+57,2025-07-10,Great Wall South,"Závora, Mozambique",Predatory Fish/Nudi Survey/Ultrasound,17.5,,40,52,Air,22,23,8,None,7.5,5,Steel,"x Hawksbill Turtle(F), 1 x Spanish Dancer"
 58,2025-07-10,Witch's Hat,"Závora, Mozambique",Manta ID/Ultrasound,15.6,,53,60,Air,22,23,7,None,7.5,5,Steel,"5x Manta alfredi (3F, 2M), 1x Marbled Electric Ray (F), 1x Whitetip Reef Shark (F)"
 59,2025-07-11,Deans,"Závora, Mozambique",Temp logger retrieval/Predatory fish,31.9,20.1,16,36,Air,23,23,10,None,7.5,5,Steel,"1x Tiger rockcod, 7x couta, 150x bigeye kingfish, school rainbow runners, 1x wahoo"
 60,2025-07-11,Witch's Hat,"Závora, Mozambique",Temp logger retrieval/Manta ID,16.5,13.1,58,61,Air,23,23,7,None,7.5,5,Steel,"3x Manta alfredi, 40x pickhandle barracuda, 1x peacock grouper, 1x marbled electric ray, 1x hawksbill (F), 2x whitetip reef shark (2F), 3x bluespotted maskray (2F, 1M)"
@@ -22,7 +22,7 @@ Dive #,Date (yyyy-mm-dd),Site,Location,Dive Type,Max depth (m),Average depth (m)
 70,2025-07-21,Deep Reef South,"Závora, Mozambique",Predatory Fish Survey,28.7,,18,40,Air,22,23,10,None,7.5,5,Steel,"2x Green turtle (1M,1F), 1x Hawksbill turtle (F), 3x Potato bass, 1x Bull shark (F), 1x Giant trevally"
 71,2025-07-22,Macanza,"Závora, Mozambique",Practice nudi transect,17.9,,50,60,Air,22,23,7,None,7.5,5,Steel,"1x Bluespotted maskray (F), 1x Greyspotted Guitarfish"
 72,2025-07-22,Witch's Hat,"Závora, Mozambique",Manta ID,16.6,,40,43,Air,22,22,7,None,7.5,5,Steel,"7x Bluespotted maskray (2F, 2M, 3U), 1x Guitarfish (U)"
-73,2025-07-24,Rio Sainas,"Závora, Mozambique",Fish survey,31.7,,22,35,Air,22,23,8,None,7.5,5,Steel,"3x Brindle bass, 1x Yellow ornate boxfish, 1x Hypselodoris cavae"
+73,2025-07-24,Rio Sainas,"Závora, Mozambique",Fish survey / Shipwreck,31.7,,22,35,Air,22,23,8,None,7.5,5,Steel,"3x Brindle bass, 1x Yellow ornate boxfish, 1x Hypselodoris cavae"
 74,2025-07-24,Area 51,"Závora, Mozambique",Practice nudi quadrat,16.6,,25,63,Air,23,23,15,None,7.5,5,Steel,"3x Whitetip reef shark (2F, 1M) "
 75,2025-07-25,Yogi's,"Závora, Mozambique",Predatory Fish Survey,31.1,,18,35,Air,22,23,20,Light,7.5,5,Steel,"1x Eagle ray (U), 7x Pickhandle barracuda, 5x African grouper, 1x Blue and yellow grouper"
 76,2025-07-25,Witch's Hat,"Závora, Mozambique",Manta ID,14.3,,60,69,Air,23,23,8,None,7.5,5,Steel,"3x Manta alfredi (1F, 2M), 1x Manta birostris (oceanic manta) (F), 1x whitetip reef shark (F), 5x bluespotted maskray (1M, 3F, 2U), 1x Jenkins whipray (1F), 1x turtle (U)"
@@ -38,8 +38,8 @@ Dive #,Date (yyyy-mm-dd),Site,Location,Dive Type,Max depth (m),Average depth (m)
 86,2026-01-18,Area 51,"Závora, Mozambique",Thesis Belt transect/SPUE,14.4,,54,60,Air,22,23,7,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,
 87,2026-01-18,Witch's Hat,"Závora, Mozambique",Thesis Belt transect,15.1,,41,48,Air,21,23,5,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,
 88,2026-01-23,Sponge City,"Závora, Mozambique",Thesis Belt transect/SPUE,22.2,,37,45,Air,25,25,3,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,
-89,2026-01-23,Area 51,"Závora, Mozambique",Thesis Belt transect/SPUE,16.0,,53,60,Air,25,25,4,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,"1x Green turtle (F), 3x Hypselodoris undescribed very tiny (>10mm) all near each other"
-90,2026-01-23,Witch's Hat,"Závora, Mozambique",Thesis Belt transect/SPUE,15.2,,44,52,Air,25,25,4,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,"1x Whitetip Reef sharks (2U), 1x Green turtle (F), 3x Bluespotted Maskray (3F),"
+89,2026-01-23,Area 51,"Závora, Mozambique",Thesis Belt transect/SPUE,16.0,,53,60,Air,25,25,4,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,"1x Green turtle (F), 3x Hypselodoris undescribed very tiny (<10mm) all near each other"
+90,2026-01-23,Witch's Hat,"Závora, Mozambique",Thesis Belt transect/SPUE,15.2,,44,52,Air,25,25,4,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,"1x Whitetip Reef sharks, 1x Green turtle (F), 3x Bluespotted Maskray (3F)"
 91,2026-01-26,Sponge City,"Závora, Mozambique",Thesis Belt transect/SPUE,21.0,17.7,39,49,Air,25,25,5,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,
 92,2026-01-26,Area 51,"Závora, Mozambique",Thesis Belt transect,17.4,13.6,31,41,Air,24,26,2,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,1x Spanish Dancer
 93,2026-01-26,Witch's Hat,"Závora, Mozambique",Thesis Belt transect/SPUE,15.7,12.4,49,55,Air,26,26,8,Surge,5 mm wetsuit w 2 mm shortie,3,Steel,"1x Potato bass, 2x Bluespotted Maskray (2F)"
@@ -117,8 +117,8 @@ Dive #,Date (yyyy-mm-dd),Site,Location,Dive Type,Max depth (m),Average depth (m)
 165,2026-07-03,"Kewalo pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Divemaster training,19.3,,45,51,Air,28,28,30,None,5,3,Aluminum,
 166,2026-07-04,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Divemaster evaluation / Wreck Dive,30.0,,24,31,Air,27,27,20,Light,5,3,Aluminum,"1x Sandbar shark, 1x Blue dragon nudi"
 167,2026-07-04,"Kewalo pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Divemaster evaluation,19.3,,40,44,Air,27,27,8,Surge,5,3,Aluminum,"1x Whitetip reef shark, 2x Moray eel"
-168,2026-07-06,Nautilus Reef,"Honolulu, O'ahu, Hawai'i",Divemaster training,13.0,8.1,35,41,Air,26,27,5,Surge,no wesuit!,3,Aluminum,1x Hawaiian green turtle
-169,2026-07-06,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Divemaster training,15.8,11.1,30,35,Air,26,28,8,Surge,no wesuit!,3,Aluminum,"3x Whitetip reef shark, 3x Moray eel"
+168,2026-07-06,Nautilus Reef,"Honolulu, O'ahu, Hawai'i",Divemaster training,13.0,8.1,35,41,Air,26,27,5,Surge,no wetsuit!,3,Aluminum,1x Hawaiian green turtle
+169,2026-07-06,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Divemaster training,15.8,11.1,30,35,Air,26,28,8,Surge,no wetsuit!,3,Aluminum,"3x Whitetip reef shark, 3x Moray eel"
 170,2026-07-11,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,18.3,12.6,40,47,Air,26,28,30,None,5,3,Aluminum,"3x Moray eel, 1x Day octopus, 2x Hawaiian green turtle"
 171,2026-07-11,"Kewalo Pipe, Secrets Reef","Honolulu, O'ahu, Hawai'i",Professional,15.4,10.7,43,49,Air,26,27,30,None,5,3,Aluminum,"1x Eagle ray, 1x Gold lace nudi, 2x trailing Imperial nudi, 2x Moray eel, 2x Hawaiian green turtle"
 172,2026-07-13,Three Tables,"North Shore, O'ahu, Hawai'i",Fun dive,14.1,8.9,66,67,Air,25,26,25,Surge,no wetsuit!,0,Aluminum,"1x Seven-eleven crab, 2x Tom Smith's nudi, 1x Gold lace nudi, 1x Caramel nudi, 1x Fellows nudi"
@@ -158,19 +158,27 @@ Dive #,Date (yyyy-mm-dd),Site,Location,Dive Type,Max depth (m),Average depth (m)
 206,2026-10-04,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,18.5,13.5,39,43,Air,26,27,30,Surge,5,3,Aluminum,"1x Eagle Ray, 9x Hawaiian green turtle, 4x Moray eel"
 207,2026-10-12,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,15.5,10.3,36,41,Air,26,27,15,Surge,5,3,Aluminum,"4x Hawaiian green turtle, 1x Moray eel, 1x Imperial nudibranch"
 208,2026-10-12,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,18.3,12.9,37,43,Air,26,27,20,Surge,5,3,Aluminum,"10x Hawaiian green turtle, 1x Moray eel"
-209,2026-10-19,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Fun,19.2,14.0,35,39,Air,26,27,15,Surge,5,3,Aluminum,"2x Eagle Ray, 7x Hawaiian green turtle, 2x Moray eel"
-210,2026-10-19,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Fun,17.2,13.2,37,42,Air,26,27,15,Surge,5,3,Aluminum,"1x Eagle Ray, 6x Hawaiian green turtle, "
+209,2026-10-19,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Fun dive,19.2,14.0,35,39,Air,26,27,15,Surge,5,3,Aluminum,"2x Eagle Ray, 7x Hawaiian green turtle, 2x Moray eel"
+210,2026-10-19,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Fun dive,17.2,13.2,37,42,Air,26,27,15,Surge,5,3,Aluminum,"1x Eagle Ray, 6x Hawaiian green turtle, "
 211,2026-10-22,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,18.3,14.5,44,49,Air,26,27,20,Surge,5,3,Aluminum,"1x Day octopus, 10x Hawaiian green turtle, 4x Moray eel"
-212,2026-10-22,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,17.4,13.1,42,48,Air,26,27,15,Surge,5,3,Aluminum,1x Dragon eel
+212,2026-10-22,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,17.4,13.1,42,48,Air,26,27,15,Surge,5,3,Aluminum,1x Dragon moray eel
 213,2026-10-25,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,16.3,12.7,45,50,Air,26,27,20,None,5,3,Aluminum,
 214,2026-10-25,Nautilus Reef,"Honolulu, O'ahu, Hawai'i",Professional,13.4,9.3,48,54,Air,26,27,30,None,5,3,Aluminum,
-215,2026-11-4,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,9.6,5.9,25,26,Air,26,26,25,None,5,3,Aluminum,2x Moray eel
-216,2026-11-4,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,14.8,10.8,21,25,Air,26,26,25,None,5,3,Aluminum,"5x Hawaiian green turtle, 1x Moray eel"
-217,2026-11-5,YO-257 and San Pedro,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,28.5,19.3,28,34,Nitrox,26,26,30,Light,5,3,Aluminum,2x Moray eel
-218,2026-11-5,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,17.0,12.5,42,48,Nitrox,26,26,25,Surge,5,3,Aluminum,"13x Hawaiian green turtle, 3x Moray eel"
-219,2026-11-9,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,36.6,20.5,14,21,Air,26,26,30,None,5,3,Aluminum,2x Blue dragon nudi
-220,2026-11-9,Keawlo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,20.3,12.0,21,26,Air,26,26,30,None,5,3,Aluminum,6 Hawaiian green turtle
-221,2026-11-11,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,30.6,20.0,17,25,Air,26,26,30,None,5,3,Aluminum,"1x White tip reef shark, 1x Blue dragon nudi"
-222,2026-11-11,Keawlo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,20.7,15.1,38,44,Air,25,26,20,None,5,3,Aluminum,1x Dragon moray eel
-223,2026-11-11,Keawlo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,17.8,13.3,27,34,Air,26,26,20,None,5,3,Aluminum,"1x Day octopus, 3x Moray eel"
+215,2026-11-04,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,9.6,5.9,25,26,Air,26,26,25,None,5,3,Aluminum,2x Moray eel
+216,2026-11-04,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,14.8,10.8,21,25,Air,26,26,25,None,5,3,Aluminum,"5x Hawaiian green turtle, 1x Moray eel"
+217,2026-11-05,YO-257 and San Pedro,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,28.5,19.3,28,34,Nitrox,26,26,30,Light,5,3,Aluminum,2x Moray eel
+218,2026-11-05,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,17.0,12.5,42,48,Nitrox,26,26,25,Surge,5,3,Aluminum,"13x Hawaiian green turtle, 3x Moray eel"
+219,2026-11-09,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,36.6,20.5,14,21,Air,26,26,30,None,5,3,Aluminum,2x Blue dragon nudi
+220,2026-11-09,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,20.3,12.0,21,26,Air,26,26,30,None,5,3,Aluminum,6 Hawaiian green turtle
+221,2026-11-11,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,30.6,20.0,17,25,Air,26,26,30,None,5,3,Aluminum,"1x Whitetip reef shark, 1x Blue dragon nudi"
+222,2026-11-11,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,20.7,15.1,38,44,Air,25,26,20,None,5,3,Aluminum,1x Dragon moray eel
+223,2026-11-11,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,17.8,13.3,27,34,Air,26,26,20,None,5,3,Aluminum,"1x Day octopus, 3x Moray eel"
 224,2026-11-11,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,16.6,11.6,32,38,Air,26,26,20,None,5,3,Aluminum,1x Day octopus
+225,2026-11-12,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,16.5,12.4,35,42,Air,26,26,30,None,5,3,Aluminum,"10x Hawaiian green turtle, 3x Moray eel"
+226,2026-11-12,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,18.5,13.1,35,41,Air,26,26,30,None,5,3,Aluminum,9x Hawaiian green turtle
+227,2026-11-13,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,30.9,18.1,18,30,Air,26,26,30,None,5,3,Aluminum,"1x Sandbar shark, 2x Whitetip reef sharks, 1x Blue dragon nudi, 1x Moray eel"
+228,2026-11-13,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,21.1,14.5,44,50,Air,26,26,30,None,5,3,Aluminum,"10x Hawaiian green turtle, 2x Moray eel"
+229,2026-11-14,Sea Tiger,"Honolulu, O'ahu, Hawai'i",Professional / Wreck Dive,32.0,19.7,18,26,Air,25,26,30,None,5,3,Aluminum,"1x Sandbar shark, 2x Blue dragon nudi, 1x Coryphellina exoptata"
+230,2026-11-14,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,18.8,14.2,31,36,Air,25,26,10,Surge,5,3,Aluminum,"8x Hawaiian green turtle, 3x Moray eel"
+231,2026-11-14,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,18.4,13.6,36,43,Air,25,26,5,Surge,5,3,Aluminum,"15x Hawaiian green turtle, 2x Moray eel"
+232,2026-11-14,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,16.5,11.7,36,43,Air,25,26,5,Surge,5,3,Aluminum,
