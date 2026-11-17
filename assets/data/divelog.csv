@@ -182,3 +182,5 @@ Dive #,Date (yyyy-mm-dd),Site,Location,Dive Type,Max depth (m),Average depth (m)
 230,2026-11-14,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,18.8,14.2,31,36,Air,25,26,10,Surge,5,3,Aluminum,"8x Hawaiian green turtle, 3x Moray eel"
 231,2026-11-14,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,18.4,13.6,36,43,Air,25,26,5,Surge,5,3,Aluminum,"15x Hawaiian green turtle, 2x Moray eel"
 232,2026-11-14,"Kewalo Pipe, Horseshoe Reef","Honolulu, O'ahu, Hawai'i",Professional,16.5,11.7,36,43,Air,25,26,5,Surge,5,3,Aluminum,
+233,2026-11-16,Nautilus Reef,"Honolulu, O'ahu, Hawai'i",Professional,13.1,9.0,19,23,Air,26,26,10,None,5,3,Aluminum,"1x Day octopus, 1x Hawaiian green turtle"
+234,2026-11-16,Kewalo Pipe,"Honolulu, O'ahu, Hawai'i",Professional,17.4,12.4,24,29,Air,25,26,5,Surge,5,3,Aluminum,"11x Hawaiian green turtle, 1x Moray eel"
