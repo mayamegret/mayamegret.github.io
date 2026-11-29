@@ -284,65 +284,69 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 
   <div class="cv-milestone"><i class="fas fa-graduation-cap"></i> Graduated MSc in Marine Biology · UAlg · November 2026</div>
 
-<div class="cv-card">
-    <div class="cv-card-title">Professional Divemaster · Waikiki Dive Center</div>
-    <div class="cv-card-subtitle">Honolulu, Hawai'i · November 2026 - Present</div>
+  <div class="cv-card">
+    <div class="cv-card-title">Divemaster · Waikiki Dive Center</div>
+    <div class="cv-card-subtitle">Honolulu, Hawai'i · November 2026 – Present</div>
     <ul>
-      <li>Lead and guide certified divers on charters and conservation dives at the shipwrecks and reefs, and assist instructors with courses</li>
-      <li>Serve as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery</li>
-      <li>Deliver pre-dive lectures on coral reef ecology and the center's citizen-science conservation program (in training)</li>
-      <li>Support guests in conducting photogrammetry surveys of the reef, and process the imagery into 3D reef models (in training)</li>
-      <li>Run front-desk and retail operations, including filling tanks with a high-pressure compressor, gear sales and rentals, and customer bookings</li>
+      <li>Lead and guide certified divers on charters and conservation dives at shipwrecks and reefs, and assist instructors with courses.</li>
+      <li>Serve as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery.</li>
+      <li>Deliver pre-dive lectures on coral reef ecology and the center's citizen-science conservation program (in training).</li>
+      <li>Support guests in conducting photogrammetry surveys of the reef, and process the imagery into 3D reef models (in training).</li>
+      <li>Run front-desk and retail operations, including filling tanks with a high-pressure compressor, gear sales and rentals, and customer bookings.</li>
     </ul>
   </div>
-  
-<div class="cv-card">
-    <div class="cv-card-title">Professional Divemaster · Hawaiian Diving Adventures</div>
-    <div class="cv-card-subtitle">Honolulu, Hawai'i · July 2026 - November 2026</div>
+
+  <div class="cv-card">
+    <div class="cv-card-title">Divemaster · Hawaiian Diving Adventures</div>
+    <div class="cv-card-subtitle">Honolulu, Hawai'i · July 2026 – November 2026</div>
     <ul>
-      <li>Guide certified divers on ocean dives to shipwrecks and reefs, ensuring safety and an exceptional experience</li>
-      <li>Serve as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery</li>
-      <li>Assist instructors with courses and student dives</li>
-      <li>Manage dive shop operations including equipment rental and customer briefings</li>
-      <li>Fill SCUBA tanks using a high-pressure compressor</li>
+      <li>Guided certified divers on ocean dives to shipwrecks and reefs, ensuring safety and an exceptional experience.</li>
+      <li>Served as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery.</li>
+      <li>Assisted instructors with courses and student dives.</li>
+      <li>Managed dive shop operations, including equipment rental and customer briefings.</li>
+      <li>Filled SCUBA tanks using a high-pressure compressor.</li>
     </ul>
   </div>
 
   <div class="cv-milestone"><i class="fas fa-award"></i> Divemaster · SSI · July 2026</div>
-  
+
   <div class="cv-card">
-    <div class="cv-card-title">Divemaster Candidate Internship · Hawaiian Diving Adventures</div>
-    <div class="cv-card-subtitle">Honolulu, Hawai'i · June–July 2026</div>
+    <div class="cv-card-title">Divemaster Internship · Hawaiian Diving Adventures</div>
+    <div class="cv-card-subtitle">Honolulu, Hawai'i · May–July 2026</div>
     <ul>
-      <li>Completed 50+ dives for Divemaster certification</li>
-      <li>Participated in daily dive charters, assisting instructors and leading dives</li>
-      <li>Assisted with dive shop operations including equipment rental and customer briefings</li>
-      <li>Filled SCUBA tanks using a high-pressure compressor</li>
+      <li>Completed 50+ dives for Divemaster certification.</li>
+      <li>Completed First Aid, CPR, Oxygen, and Stress &amp; Rescue certifications.</li>
+      <li>Participated in daily dive charters, assisting instructors and leading dives.</li>
+      <li>Assisted with dive shop operations, including equipment rental and customer briefings.</li>
+      <li>Filled SCUBA tanks using a high-pressure compressor.</li>
     </ul>
   </div>
 
-<div class="cv-milestone"><i class="fas fa-award"></i> Stress & Rescue · First Aid, CPR & O2 · SSI · May 2026</div>
+  <div class="cv-milestone"><i class="fas fa-award"></i> Stress &amp; Rescue · First Aid, CPR &amp; O2 · SSI · May 2026</div>
 
   <div class="cv-card">
-    <div class="cv-card-title">Researcher · Marine Action Research Expeditions</div>
-    <div class="cv-card-subtitle">Závora, Mozambique · January–March 2026</div>
+    <div class="cv-card-title">Thesis Researcher · Marine Action Research Expeditions</div>
+    <div class="cv-card-subtitle">Závora, Mozambique · January–February 2026</div>
     <ul>
-      <li>Lead 45 scientific dive surveys</li>
-      <li>Deployed three different SCUBA-based sampling methodologies including Sightings Per Unit Effort (SPUE), Quadrats along a transect, and Belt transects for sampling nudibranchs</li>
-      <li>Measured, photographed, and recorded data on nudibranchs</li>
-      <li>Analyzed data using R to determine the impact of sampling methodology on diversity and abundance estimates of nudibranchs</li>
+      <li>Led 45 scientific dive surveys.</li>
+      <li>Deployed three SCUBA-based sampling methodologies for nudibranchs: Sightings Per Unit Effort (SPUE), quadrats along a transect, and belt transects.</li>
+      <li>Measured, photographed, and recorded data on nudibranchs.</li>
+      <li>Analyzed data in R to determine the impact of sampling methodology on nudibranch diversity and abundance estimates.</li>
     </ul>
   </div>
 
   <div class="cv-card">
-    <div class="cv-card-title">Intern · Marine Action Research Expeditions</div>
-    <div class="cv-card-subtitle">Závora, Mozambique · July 2025</div>
+    <div class="cv-card-title">Research Intern · Marine Action Research Expeditions</div>
+    <div class="cv-card-subtitle">Závora, Mozambique · July–August 2025</div>
     <ul>
-      <li>Completed 26 scientific dives in the inshore and offshore reefs of Závora, Mozambique</li>
-      <li>Manta ray photo identification</li>
-      <li>Conducted nudibranch, coral, seahorse, and predatory fish surveys using transect and quadrat methodologies</li>
-      <li>Fluke photo ID and land-based surveys on population abundance and migratory patterns of Humpback whales</li>
-      <li>Monitoring colonization of an artificial reef</li>
+      <li>Completed 26 scientific dives between 10 and 30 meters on the inshore and offshore reefs of Závora.</li>
+      <li>Surveyed nudibranch abundance and species diversity on shallow inshore reefs using quadrats and effort-standardized methods.</li>
+      <li>Conducted transect surveys of coral species diversity, abundance, and health in the Závora rockpool reef ecosystem.</li>
+      <li>Surveyed seahorse abundance and species diversity in the Barra Lagoon.</li>
+      <li>Photographed reef and oceanic manta rays for photo identification.</li>
+      <li>Conducted fluke photo ID and land-based surveys of humpback whale population abundance and migratory patterns.</li>
+      <li>Monitored the colonization of an artificial reef using photo quadrats, video transects, and stationary fish census.</li>
+      <li>Conducted predatory fish surveys focused on grouper and pelagic fish abundance.</li>
     </ul>
   </div>
 
@@ -352,23 +356,23 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 
   <div class="cv-milestone"><i class="fas fa-graduation-cap"></i> Graduated UCSD · June 2024</div>
 
-   <div class="cv-card">
-    <div class="cv-card-title">Admissions Clerk · Birch Aquarium · Scripps Institution of Oceanography</div>
-    <div class="cv-card-subtitle">San Diego, California · January 2022–June 2024</div>
+  <div class="cv-card">
+    <div class="cv-card-title">Guest Service Representative · Birch Aquarium · Scripps Institution of Oceanography</div>
+    <div class="cv-card-subtitle">San Diego, California · January 2022 – June 2024</div>
     <ul>
-      <li>Handled all phases of guest visits, ensuring an exceptional experience</li>
+      <li>Handled all phases of guest visits, ensuring an exceptional experience.</li>
     </ul>
   </div>
 
   <div class="cv-card">
-    <div class="cv-card-title">Conservation Researcher · Wildlife Sense</div>
+    <div class="cv-card-title">Conservationist · Wildlife Sense</div>
     <div class="cv-card-subtitle">Cephalonia, Greece · July–August 2023</div>
     <ul>
-      <li>Protected sea turtle nests and monitored their incubation progress</li>
-      <li>Relocated endangered nests to ensure survival during their incubation period</li>
-      <li>Tagged nesting female turtles</li>
-      <li>Aided hatchlings on their journey to sea to ensure their survival</li>
-      <li>Conducted beach mapping and beach cleanups</li>
+      <li>Surveyed beaches to protect Loggerhead sea turtle nests and monitored their incubation progress.</li>
+      <li>Relocated endangered nests to ensure their survival during incubation.</li>
+      <li>Tagged nesting female turtles.</li>
+      <li>Aided hatchlings on their journey to sea to ensure their survival.</li>
+      <li>Conducted beach mapping and beach cleanups.</li>
     </ul>
   </div>
 
@@ -377,14 +381,14 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
   <div class="cv-milestone"><i class="fas fa-award"></i> Open Water · NAUI · August 2022</div>
 
   <div class="cv-card">
-    <div class="cv-card-title">Conservation Researcher · BIOMA</div>
+    <div class="cv-card-title">Conservationist · BIOMA</div>
     <div class="cv-card-subtitle">Ostional, Costa Rica · July 2021</div>
     <ul>
-      <li>Collected data on the nesting habits of Olive Ridley sea turtles</li>
-      <li>Analyzed data collected to better understand the effects of sea turtle monitoring on the surrounding community, oceanic ecosystems, and sea turtle populations</li>
-      <li>Tagged nesting female turtles</li>
-      <li>Aided hatchlings on their journey to sea to ensure their survival</li>
-      <li>Planted trees, participated in beach cleanups, and conducted other conservation work</li>
+      <li>Collected data on the nesting habits of Olive Ridley sea turtles during an arribada.</li>
+      <li>Analyzed data to better understand the effects of sea turtle monitoring on the surrounding community, ocean ecosystems, and sea turtle populations.</li>
+      <li>Tagged nesting female turtles.</li>
+      <li>Rescued endangered hatchlings and aided them on their journey to sea.</li>
+      <li>Planted trees, participated in beach cleanups, and conducted other conservation work.</li>
     </ul>
   </div>
 
