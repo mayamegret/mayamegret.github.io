@@ -205,7 +205,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 
 <div class="cv-panel-row">
   <div>
-    <p class="cv-summary">I am a marine biologist and scientific diver completing my masters in marine biology at the Universidade do Algarve, with field research experience across Mozambique, San Diego, Greece, Costa Rica, and Australia. My thesis research compared SCUBA-based sampling methodologies for assessing nudibranch diversity and abundance on rocky reef ecosystems in Mozambique. I am passionate about scientific diving, marine biodiversity, underwater photography, and conservation, and am an SSI Divemaster in Hawai'i, with 200+ lifetime dives logged.</p>
+    <p class="cv-summary">I am a marine biologist and scientific diver with an MSc in Marine Biology from the Universidade do Algarve, with field research experience across Mozambique, San Diego, Greece, Costa Rica, and Australia. My thesis research compared SCUBA-based sampling methodologies for assessing nudibranch diversity and abundance on rocky reef ecosystems in Mozambique. I am passionate about scientific diving, marine biodiversity, underwater photography, and conservation, and am an SSI Divemaster in Hawai'i, with 200+ lifetime dives logged.</p>
   </div>
   <div>
     <div class="cv-section-title"><i class="fas fa-microscope"></i> Research Interests</div>
@@ -224,7 +224,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
   <div>
     <div class="cv-section-title"><i class="fas fa-graduation-cap"></i> Education</div>
 <ul class="cv-list">
-  <li><strong>MSc in Marine Biology</strong>, Universidade do Algarve, Faro, Portugal. Expected 2026.</li>
+  <li><strong>MSc in Marine Biology</strong>, Universidade do Algarve, Faro, Portugal. 2026.</li>
   <li><strong>BS in Marine Biology</strong>, Scripps Institution of Oceanography, University of California San Diego. 2024.</li>
   <li>Study Abroad, University of Queensland, Brisbane, Australia. 2022.</li>
 </ul>
@@ -282,6 +282,8 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 <div class="cv-section-title"><i class="fas fa-briefcase"></i> Work Experience</div>
 <div class="cv-timeline">
 
+  <div class="cv-milestone"><i class="fas fa-graduation-cap"></i> Graduated MSc in Marine Biology · UAlg · November 2026</div>
+
 <div class="cv-card">
     <div class="cv-card-title">Professional Divemaster · Waikiki Dive Center</div>
     <div class="cv-card-subtitle">Honolulu, Hawai'i · November 2026 - Present</div>
@@ -290,7 +292,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
       <li>Serve as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery</li>
       <li>Deliver pre-dive lectures on coral reef ecology and the center's citizen-science conservation program (in training)</li>
       <li>Support guests in conducting photogrammetry surveys of the reef, and process the imagery into 3D reef models (in training)</li>
-      <li>Run front-desk and retail operations, including filling tanks with high-pressor compressor, gear sales and rentals, and customer bookings</li>
+      <li>Run front-desk and retail operations, including filling tanks with a high-pressure compressor, gear sales and rentals, and customer bookings</li>
     </ul>
   </div>
   
