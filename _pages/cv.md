@@ -205,7 +205,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 
 <div class="cv-panel-row">
   <div>
-    <p class="cv-summary">I am a marine biologist and scientific diver with an MSc in Marine Biology from the Universidade do Algarve. My field research experience spans Mozambique, the US, Greece, Costa Rica, and Australia. I am an SSI Divemaster with 200+ logged dives, currently based in Hawai'i. 
+    <p class="cv-summary">I am a marine biologist and scientific diver with an MSc in Marine Biology from the Universidade do Algarve. My field research experience spans Mozambique, Greece, Portugal, the US, Costa Rica, and Australia. I am an SSI Divemaster with 200+ logged dives, currently based in Hawai'i. 
 
 My thesis compared SCUBA-based sampling methods for assessing nudibranch abundance, diversity and community composition on rocky reefs in Závora, Mozambique. It combined underwater fieldwork with statistical analysis in R, providing insight into how survey design shapes the data that monitoring programs depend on.</p>
   </div>
