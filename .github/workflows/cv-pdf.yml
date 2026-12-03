@@ -1,0 +1,56 @@
+# Rebuilds files/MegretMaya_CV.pdf from https://mayamegret.com/cv/
+# every time the website finishes publishing.
+name: Build CV PDF
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]   # GitHub's own "publish the site" job
+    types: [completed]
+  workflow_dispatch:                         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: cv-pdf
+  cancel-in-progress: true
+
+jobs:
+  pdf:
+    # Run after a successful publish, but not after the publish caused by this job's own commit
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       !contains(github.event.workflow_run.head_commit.message, 'Update CV PDF'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Puppeteer
+        run: npm install --no-save --no-package-lock puppeteer@23
+
+      - name: Give the site a moment to finish publishing
+        run: sleep 30
+
+      - name: Make the PDF
+        run: |
+          mkdir -p files
+          node .github/scripts/cv-pdf.js https://mayamegret.com/cv/ files/MegretMaya_CV.pdf
+
+      - name: Save the PDF to the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add files/MegretMaya_CV.pdf
+          git diff --cached --quiet && exit 0
+          git commit -m "Update CV PDF"
+          git push
+          # Ask GitHub Pages to republish so the new PDF goes live
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
