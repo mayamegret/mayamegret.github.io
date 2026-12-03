@@ -235,7 +235,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
     --pdf-blue: #3a6fd8;    /* bullets and accent lines */
     --pdf-text: #222831;    /* body text */
   }
-  @page { size: letter; margin: 0.45in 0.5in; }
+  @page { size: letter; margin: 0.4in 0.5in; }
   html { font-size: 9pt !important; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
@@ -254,6 +254,16 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
   #main, .page__inner-wrap, .page__content, .archive { margin: 0 !important; padding: 0 !important; }
   a[href]:after { content: none !important; }  /* stop the theme printing URLs after links */
 
+  /* One font for the PDF, so it looks the same wherever it's made (Arial = Liberation Sans on GitHub) */
+  body, body * { font-family: Arial, "Liberation Sans", Helvetica, sans-serif !important; }
+  .fas, .fab, .far { font-family: "Font Awesome 6 Free" !important; }
+
+  /* Undo the theme's website spacing: menu/footer padding, gaps under bullets, large paragraph text */
+  body { padding: 0 !important; margin: 0 !important; }
+  .archive li, .page__content li { margin-bottom: 0 !important; line-height: 1.28 !important; }
+  .archive ul { margin-top: 0; }
+  .archive p { font-size: 1rem; line-height: 1.45; }
+
   .cv-print-only { display: block; }
 
   /* Name and contact header (PDF only) */
@@ -265,16 +275,16 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
     margin-bottom: 0.8rem;
   }
   .cv-print-name {
-    font-size: 2.5rem;
+    font-size: 2.5rem !important;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    line-height: 1.1;
-    margin: 0;
+    line-height: 1.1 !important;
+    margin: 0 !important;
     color: var(--pdf-navy) !important;
   }
-  .cv-print-tagline { font-size: 1.15rem; margin: 0.2rem 0; }
-  .cv-print-contact { font-size: 0.9rem; margin: 0; }
+  .cv-print-tagline { font-size: 1.15rem !important; margin: 0.2rem 0 !important; }
+  .cv-print-contact { font-size: 0.9rem !important; margin: 0 !important; }
 
   /* Section headings: navy text with a light blue rule underneath */
   .cv-section-title {
@@ -285,7 +295,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
     border-left: none;
     border-bottom: 1.5px solid var(--pdf-blue);
     padding: 0 0 3px 0;
-    margin: 1.15rem 0 0.45rem 0;
+    margin: 1rem 0 0.4rem 0;
     break-after: avoid;
   }
 
@@ -305,16 +315,20 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
   .cv-top .cv-panel-row, .cv-top .cv-panel-row-wide { display: contents; }
   .cv-top .cv-intro     { grid-area: intro; }
   .cv-top .cv-education { grid-area: education; }
-  .cv-top .cv-interests { grid-area: interests; }
+  .cv-top .cv-research  { grid-area: interests; }
   .cv-top .cv-certs     { grid-area: certs; }
-  .cv-summary { font-size: 0.95rem; line-height: 1.5; margin: 0 0 0.3rem 0; }
+  .cv-top .cv-intro, .cv-top .cv-education, .cv-top .cv-research, .cv-top .cv-certs {
+    display: block !important;
+    align-self: start;
+  }
+  .cv-summary { font-size: 0.95rem !important; line-height: 1.45 !important; margin: 0 0 0.3rem 0 !important; }
 
   .cv-panel-row, .cv-panel-row-wide {
     grid-template-columns: 1fr 1fr !important;
     gap: 0 28px;
     margin-bottom: 0.3rem;
   }
-  .cv-panel-row .cv-section-title, .cv-panel-row-wide .cv-section-title { margin-top: 1.15rem; }
+  .cv-panel-row .cv-section-title, .cv-panel-row-wide .cv-section-title { margin-top: 1rem; }
   .cv-list { margin-bottom: 0.4rem; }
   .cv-list li, .cv-two-col li { padding: 1px 0 1px 1.1rem; }
   .cv-list li::before, .cv-two-col li::before, .cv-sublist li::before { color: var(--pdf-blue) !important; }
@@ -329,11 +343,11 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
     background: none;
     border-radius: 0;
     padding: 0;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.5rem;
     break-inside: avoid;   /* never split one job across two pages */
   }
-  .cv-card-title { color: var(--pdf-navy) !important; }
-  .cv-card-subtitle { margin-bottom: 2px; font-style: italic; }
+  .cv-card-title { color: var(--pdf-navy) !important; line-height: 1.3 !important; margin: 0 !important; }
+  .cv-card-subtitle { line-height: 1.3 !important; margin: 0 0 2px 0 !important; font-style: italic; }
   .cv-card ul { margin-top: 2px; }
   .cv-card ul li { margin-bottom: 1px; }
   .cv-card ul li::marker { color: var(--pdf-blue); }
@@ -355,7 +369,7 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 
 My thesis compared SCUBA-based sampling methods for assessing nudibranch abundance, diversity and community composition on rocky reefs in Závora, Mozambique. It combined underwater fieldwork with statistical analysis in R, providing insight into how survey design shapes the data that monitoring programs depend on.</p>
   </div>
-  <div class="cv-interests">
+  <div class="cv-research">
     <div class="cv-section-title"><i class="fas fa-microscope"></i> Research Interests</div>
     <ul class="cv-list">
       <li>Nudibranch and invertebrate ecology</li>
