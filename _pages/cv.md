@@ -205,17 +205,17 @@ h1::after, h2::after, h3::after { background-color: #4B2E0F !important; border-c
 
 <div class="cv-panel-row">
   <div>
-    <p class="cv-summary">I am a marine biologist and scientific diver with an MSc in Marine Biology from the Universidade do Algarve, with field research experience across Mozambique, San Diego, Greece, Costa Rica, and Australia. My thesis research compared SCUBA-based sampling methodologies for assessing nudibranch diversity and abundance on rocky reef ecosystems in Mozambique. I am passionate about scientific diving, marine biodiversity, underwater photography, and conservation, and am an SSI Divemaster in Hawai'i, with 200+ lifetime dives logged.</p>
+    <p class="cv-summary">I am a marine biologist and scientific diver with an MSc in Marine Biology from the Universidade do Algarve. My field research experience spans Mozambique, the US, Greece, Costa Rica, and Australia. I am an SSI Divemaster with 200+ logged dives, currently based in Hawai'i. 
+
+My thesis compared SCUBA-based sampling methods for assessing nudibranch abundance, diversity and community composition on rocky reefs in Závora, Mozambique. It combined underwater fieldwork with statistical analysis in R, providing insight into how survey design shapes the data that monitoring programs depend on.</p>
   </div>
   <div>
     <div class="cv-section-title"><i class="fas fa-microscope"></i> Research Interests</div>
     <ul class="cv-list">
-      <li>Scientific diving</li>
       <li>Nudibranch and invertebrate ecology</li>
       <li>Sea turtle conservation</li>
       <li>Coral reef ecosystem health and restoration</li>
-      <li>Underwater photography as a research tool</li>
-      <li>Photogrammetry</li>
+      <li>Underwater photography and photogrammetry as research tools</li>
     </ul>
   </div>
 </div>
