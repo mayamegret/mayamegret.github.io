@@ -608,8 +608,8 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
       <li>Marine Biology Colloquium</li>
       <li>Marine Biochemistry</li>
       <li>Marine Biology Laboratory</li>
-      <li>Statistical Methods</li>
-      <li>Ocean Physics and Chemistry</li>
+      <li>Statistical Methods (R Software)</li>
+      <li>Physics and Chemistry of the Oceans</li>
       <li>Marine Mammal Biology</li>
       <li>Ecophysiology of Marine Plants</li>
       <li>Marine Biogeography and Evolution</li>
