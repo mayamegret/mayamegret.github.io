@@ -6,6 +6,9 @@ header:
 author_profile: true
 ---
 <style>
+  .page__hero img {
+  object-position: 50% 65%;
+}
   .about-images {
   float: right;
   width: 220px;
