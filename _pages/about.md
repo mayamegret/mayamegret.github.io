@@ -6,7 +6,26 @@ header:
 author_profile: true
 ---
 <style>
-  .page__hero img {
+/* Colour palette from the header photo */
+:root {
+  --granite: #40523E;
+  --cool-steel: #8DB1BA;
+  --cerulean: #427B8F;
+  --dark-teal: #19484A;
+  --dark-teal-2: #0D3334;
+  --celadon: #B0CA9C;
+}
+/* Page heading */
+h1.page__title {
+  color: var(--dark-teal-2) !important;
+  border-bottom-color: var(--cerulean) !important;
+}
+h1.page__title::after {
+  background-color: var(--cerulean) !important;
+  border-color: var(--cerulean) !important;
+}
+/* Header image position: lower second number = photo slides down */
+.page__hero img {
   object-position: 50% 65%;
 }
   .about-images {
@@ -25,6 +44,7 @@ author_profile: true
 }
 .about-text {
   text-align: justify;
+  color: var(--dark-teal);
 }
 .about-text p {
   margin: 0 0 1rem;
@@ -39,18 +59,18 @@ author_profile: true
   flex: 1 1 180px;
   text-align: center;
   padding: 7px 16px;
-  border: 2px solid #3f6b56;
+  border: 2px solid var(--cerulean);
   border-radius: 0;
-  background: #3f6b56;
+  background: var(--cerulean);
   color: #fff;
   font-size: 0.9rem;
   text-decoration: none !important;
   transition: all 0.2s;
 }
 .about-link-btn:hover {
-  background: #ffa44a;
-  border-color: #ffa44a;
-  color: #fff !important;
+  background: var(--cool-steel);
+  border-color: var(--cool-steel);
+  color: var(--dark-teal-2) !important;
 }
 article.page {
   position: relative;
