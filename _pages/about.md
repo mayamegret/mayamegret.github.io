@@ -59,18 +59,18 @@ h1.page__title::after {
   flex: 1 1 180px;
   text-align: center;
   padding: 7px 16px;
-  border: 2px solid var(--cerulean);
+  border: 2px solid var(--celadon);
   border-radius: 0;
-  background: var(--cerulean);
-  color: #fff;
+  background: var(--celadon);
+  color: var(--dark-teal-2);
   font-size: 0.9rem;
   text-decoration: none !important;
   transition: all 0.2s;
 }
 .about-link-btn:hover {
-  background: var(--cool-steel);
-  border-color: var(--cool-steel);
-  color: var(--dark-teal-2) !important;
+  background: var(--cerulean);
+  border-color: var(--cerulean);
+  color: #fff !important;
 }
 article.page {
   position: relative;
