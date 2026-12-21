@@ -447,7 +447,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Divemaster · Waikiki Dive Center</div>
-    <div class="cv-card-subtitle">Honolulu, Hawai'i · November 2026 – Present · Full-time</div>
+    <div class="cv-card-subtitle">Honolulu, Hawai'i · November 2026 – Present</div>
     <ul>
       <li>Lead and guide certified divers on charters and conservation dives at shipwrecks and reefs, and assist instructors with courses.</li>
       <li>Serve as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery.</li>
@@ -459,7 +459,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Divemaster &amp; Social Media/Website Coordinator · Hawaiian Diving Adventures</div>
-    <div class="cv-card-subtitle">Honolulu, Hawai'i · July 2026 – November 2026 · Part-time (20 hrs/week)</div>
+    <div class="cv-card-subtitle">Honolulu, Hawai'i · July 2026 – November 2026</div>
     <ul>
       <li>Guided certified divers on ocean dives to shipwrecks and reefs, ensuring safety and an exceptional experience.</li>
       <li>Served as deckhand on dive charters, handling docking and undocking lines, tying in to permanent moorings, loading gear, and assisting with diver entry and recovery.</li>
@@ -475,7 +475,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Divemaster Internship · Hawaiian Diving Adventures</div>
-    <div class="cv-card-subtitle">Honolulu, Hawai'i · May–July 2026 · Full-time</div>
+    <div class="cv-card-subtitle">Honolulu, Hawai'i · May–July 2026</div>
     <ul>
       <li>Completed 50+ dives for Divemaster certification.</li>
       <li>Completed First Aid, CPR, Oxygen, and Stress &amp; Rescue certifications.</li>
@@ -489,7 +489,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Thesis Researcher · Marine Action Research Expeditions</div>
-    <div class="cv-card-subtitle">Závora, Mozambique · January–February 2026 · Full-time</div>
+    <div class="cv-card-subtitle">Závora, Mozambique · January–February 2026</div>
     <ul>
       <li>Led 45 scientific dive surveys.</li>
       <li>Deployed three SCUBA-based sampling methodologies for nudibranchs: Sightings Per Unit Effort (SPUE), quadrats along a transect, and belt transects.</li>
@@ -500,7 +500,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Research Intern · Marine Action Research Expeditions</div>
-    <div class="cv-card-subtitle">Závora, Mozambique · July–August 2025 · Full-time</div>
+    <div class="cv-card-subtitle">Závora, Mozambique · July–August 2025</div>
     <ul>
       <li>Completed 26 scientific dives between 10 and 30 meters on the inshore and offshore reefs of Závora.</li>
       <li>Surveyed nudibranch abundance and species diversity on shallow inshore reefs using quadrats and effort-standardized methods.</li>
@@ -521,7 +521,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Guest Service Representative · Birch Aquarium · Scripps Institution of Oceanography</div>
-    <div class="cv-card-subtitle">San Diego, California · January 2022 – June 2024 · Part-time (20 hrs/week)</div>
+    <div class="cv-card-subtitle">San Diego, California · January 2022 – June 2024</div>
     <ul>
       <li>Handled all phases of guest visits, ensuring an exceptional experience.</li>
     </ul>
@@ -529,7 +529,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Conservationist · Wildlife Sense</div>
-    <div class="cv-card-subtitle">Cephalonia, Greece · July–August 2023 · Full-time</div>
+    <div class="cv-card-subtitle">Cephalonia, Greece · July–August 2023</div>
     <ul>
       <li>Surveyed beaches to protect Loggerhead sea turtle nests and monitored their incubation progress.</li>
       <li>Relocated endangered nests to ensure their survival during incubation.</li>
@@ -545,7 +545,7 @@ My thesis compared SCUBA-based sampling methods for assessing nudibranch abundan
 
   <div class="cv-card">
     <div class="cv-card-title">Conservationist · BIOMA</div>
-    <div class="cv-card-subtitle">Ostional, Costa Rica · July 2021 · Full-time</div>
+    <div class="cv-card-subtitle">Ostional, Costa Rica · July 2021</div>
     <ul>
       <li>Collected data on the nesting habits of Olive Ridley sea turtles during an arribada.</li>
       <li>Analyzed data to better understand the effects of sea turtle monitoring on the surrounding community, ocean ecosystems, and sea turtle populations.</li>
